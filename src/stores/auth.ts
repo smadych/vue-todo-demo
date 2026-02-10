@@ -1,12 +1,11 @@
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
-
 import { getUsers } from '@/api/users'
 import type { User } from '@/types/user'
 
 export const useAuthStore = defineStore('auth', () => {
   const currentUser = ref<User | null>(null)
-  const isLoading = ref(false)
+  const isLoading = ref<boolean>(false)
   const error = ref<string | null>(null)
 
   const isAuthenticated = computed(() => currentUser.value !== null)
@@ -50,4 +49,8 @@ export const useAuthStore = defineStore('auth', () => {
     login,
     logout
   }
-})
+},
+{
+  persist: true
+}
+)

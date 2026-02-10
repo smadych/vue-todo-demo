@@ -1,16 +1,7 @@
 <template>
   <v-app>
-    <v-main class="auth-layout">
+    <v-main class="d-flex justify-center align-center">
       <router-view />
     </v-main>
   </v-app>
 </template>
-
-<style scoped>
-.auth-layout {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-}
-</style>

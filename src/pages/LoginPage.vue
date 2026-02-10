@@ -1,5 +1,5 @@
 <template>
-  <v-card width="400">
+  <v-card width="400" class="ma-4">
     <v-card-title>Login</v-card-title>
 
     <v-card-text>
@@ -50,8 +50,8 @@ import { useRouter } from 'vue-router'
 const authStore = useAuthStore()
 const router = useRouter()
 
-const username = ref('')
-const phone = ref('')
+const username = ref<string>('')
+const phone = ref<string>('')
 
 const usernameRules = [
   (v: string) => !!v || 'Username is required',
@@ -80,5 +80,3 @@ const submit = async () => {
   }
 }
 </script>
-
-<style scoped></style>
